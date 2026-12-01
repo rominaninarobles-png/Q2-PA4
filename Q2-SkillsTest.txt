@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>OBMC Enrollment</title>
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Forms</title>
+
+ <link rel="stylesheet" href="style.css">
+
+    <!-- Latest compiled and minified CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Latest compiled JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+
+</style>
+</head>
+
+<nav class="navbar navbar-expand-sm navbar-dark bg-dark">
+  <div class="container-fluid">
+
+    <a class="navbar-brand" href="javascript:void(0)"><img src="https://storage.googleapis.com/oa_disk001/obgreenhills/65/documents/1768434887-159.png" alt="Logo" width="50px"></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mynavbar">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item">
+          <a class="nav-link active" href="index.html">Home</a>
+        </li>
+      <form class="d-flex">
+        <input class="form-control me-2" type="text" placeholder="Search">
+        <button class="btn btn-primary" type="button">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<body>
+
+<h1>OBMC Student Enrollment Form</h1>
+
+<div class="form">
+<form onsubmit="alert('Submitted!'); return false;">
+
+<h3>Student Information</h3>
+<input placeholder="First Name" required>
+<input placeholder="Last Name" required><br>
+Birth Date: <input type="date" required><br>
+Gender:
+<select required>
+<option value="">Select</option>
+<option>Male</option>
+<option>Female</option>
+</select>
+
+Grade:
+<select required>
+<option value="">Select</option>
+<option>Grade 9</option>
+<option>Grade 10</option>
+</select>
+
+<h3>Contact Details</h3>
+<input type="email" placeholder="Email Address" required><br>
+<input placeholder="Contact Number" required>
+
+<h3>Other Information</h3>
+<input type="radio" name="mode" required> Online
+<input type="radio" name="mode"> Face-to-Face<br>
+
+<input type="checkbox" required>
+I confirm my information is correct.<br><br>
+
+<center><button>Submit Enrollment</button></center>
+
+</form>
+</div>
+
+<footer>© 2026 Student Enrollment | 9-Section</footer>
+
+</body>
+</html>
